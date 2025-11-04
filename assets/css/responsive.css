@@ -1,0 +1,42 @@
+@media (min-width: 992px ) {
+    /* HEADER */
+    .box-header {
+        justify-content:space-between;
+        padding: 0 2rem;
+    }
+
+    .nav-toggle-btn  {
+        display: none;
+    }
+
+    .nav-menu {
+        display: flex;
+    }
+
+    /* FOOTER */
+    .footer-top {
+        grid-template-columns: 1.2fr .8fr .8fr 1.2fr;
+        align-items: start;
+        gap: 1.2rem;
+    }
+
+    .newsletter-form {
+        grid-template-columns: 1fr auto;
+        align-items: center;
+    }
+
+    .footer-bottom__wrap {
+        grid-template-columns: 1fr auto;
+    }
+}
+
+@media (min-width: 576px) {
+     .newsletter-form {
+        display: flex;
+    }
+
+    .box-header {
+        justify-content:space-between;
+        padding: 0 2rem;
+    }
+}

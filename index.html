@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Cámaras Fotográficas</title>
+    <link rel="stylesheet" href="assets/css/normalize.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/styleIndex.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&family=Roboto:wght@600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <div class="box-header">
+            <a href="index.html"><img class="logo" src="assets/img/Logo Tienda Cámaras Fotográficas.png" alt="logo"></a>
+            <!-- Botón hamburguesa (solo visible en móvil/tablet) -->
+            <button class="nav-toggle-btn" aria-label="Menú">
+                <svg width="40" height="40" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </button>
+             <nav class="nav-menu" aria-label="navegación principal">
+                <ul class="menu">
+                    <li><a href="index.html" class="active">INICIO</a></li>
+                    <li><a href="catalogo.html">CATALOGO</a></li>
+                    <li><a href="ofertas.html">OFERTAS</a></li>
+                    <li><a href="contacto.html">CONTACTO</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+   <main>
+        <!-- HERO -->
+        <section class="home-hero" aria-labelledby="hero-title">
+            <div class="home-hero__content">
+            <h1 id="hero-title">Captura el mundo con precisión profesional</h1>
+            <p>Las mejores cámaras, lentes y accesorios con garantía oficial y soporte experto.</p>
+            <div class="home-hero__cta">
+                <a class="btn btn--primary" href="catalogo.html">Ver catálogo</a>
+                <a class="btn btn--ghost" href="ofertas.html">Ver ofertas</a>
+            </div>
+
+            <ul class="home-hero__trust" aria-label="Beneficios de la tienda">
+                <li>Envío rápido</li>
+                <li>Garantía oficial</li>
+                <li>Soporte 24/7</li>
+            </ul>
+            </div>
+        </section>
+
+        <!-- CATEGORÍAS DESTACADAS -->
+        <section class="home-categories" aria-labelledby="cat-title">
+            <div class="container">
+            <h2 id="cat-title">Compra por categoría</h2>
+
+            <div class="grid-cards">
+                <article class="card cat">
+                <a href="catalogo.html#camaras" class="card__link" aria-label="Ver categoría Cámaras">
+                    <div class="card__media" role="img" aria-label="Cámaras"></div>
+                    <h3 class="card__title">Cámaras</h3>
+                </a>
+                </article>
+
+                <article class="card cat">
+                <a href="catalogo.html#lentes" class="card__link" aria-label="Ver categoría Lentes">
+                    <div class="card__media" role="img" aria-label="Lentes"></div>
+                    <h3 class="card__title">Lentes</h3>
+                </a>
+                </article>
+
+                <article class="card cat">
+                <a href="catalogo.html#accesorios" class="card__link" aria-label="Ver categoría Accesorios">
+                    <div class="card__media" role="img" aria-label="Accesorios"></div>
+                    <h3 class="card__title">Accesorios</h3>
+                </a>
+                </article>
+
+                <article class="card cat">
+                <a href="catalogo.html#iluminacion" class="card__link" aria-label="Ver categoría Iluminación">
+                    <div class="card__media" role="img" aria-label="Iluminación"></div>
+                    <h3 class="card__title">Iluminación</h3>
+                </a>
+                </article>
+            </div>
+            </div>
+        </section>
+
+        <!-- MÁS VENDIDOS (scroll-snap horizontal) -->
+        <section class="home-bestsellers" aria-labelledby="best-title">
+            <div class="container">
+            <h2 id="best-title">Más vendidos</h2>
+
+            <div class="snap-row" role="list">
+                <!-- Card Producto -->
+                <article class="card product" role="listitem">
+                <a href="catalogo.html#prod-1" class="card__link">
+                    <div class="card__media" role="img" aria-label="Cámara mirrorless profesional"></div>
+                    <div class="card__body">
+                    <h3 class="card__title">Mirrorless Pro X</h3>
+                    <p class="price">$1.299</p>
+                    <span class="btn btn--mini">Ver detalle</span>
+                    </div>
+                </a>
+                </article>
+
+                <article class="card product" role="listitem">
+                <a href="catalogo.html#prod-2" class="card__link">
+                    <div class="card__media" role="img" aria-label="Lente 50mm f/1.8"></div>
+                    <div class="card__body">
+                    <h3 class="card__title">Lente 50mm f/1.8</h3>
+                    <p class="price">$199</p>
+                    <span class="btn btn--mini">Ver detalle</span>
+                    </div>
+                </a>
+                </article>
+
+                <article class="card product" role="listitem">
+                <a href="catalogo.html#prod-3" class="card__link">
+                    <div class="card__media" role="img" aria-label="Trípode de fibra de carbono"></div>
+                    <div class="card__body">
+                    <h3 class="card__title">Trípode Carbon</h3>
+                    <p class="price">$149</p>
+                    <span class="btn btn--mini">Ver detalle</span>
+                    </div>
+                </a>
+                </article>
+
+                <article class="card product" role="listitem">
+                <a href="catalogo.html#prod-4" class="card__link">
+                    <div class="card__media" role="img" aria-label="Kit de iluminación LED"></div>
+                    <div class="card__body">
+                    <h3 class="card__title">Kit LED Studio</h3>
+                    <p class="price">$259</p>
+                    <span class="btn btn--mini">Ver detalle</span>
+                    </div>
+                </a>
+                </article>
+            </div>
+            </div>
+        </section>
+
+        <!-- CTA ANCHA -->
+        <section class="home-cta" aria-labelledby="cta-title">
+            <div class="container home-cta__box">
+            <h2 id="cta-title">¿Dudas para elegir tu equipo?</h2>
+            <p>Te asesoramos gratis por WhatsApp para armar tu set perfecto.</p>
+            <a class="btn btn--primary" href="contacto.html">Hablar con un asesor</a>
+            </div>
+        </section>
+   </main>
+
+
+   <footer class="site-footer" aria-labelledby="footer-title">
+        <div class="container footer-top">
+            <!-- Marca / descripción -->
+            <div class="footer-brand">
+            <a href="index.html" class="footer-logo" aria-label="Inicio">
+                <img id="logo-bn" src="assets/img/Logo BN.png" alt="Tienda Cámaras Fotográficas" />
+            </a>
+            <p class="footer-desc">
+                Equipos profesionales de fotografía, lentes y accesorios con garantía oficial y asesoría experta.
+            </p>
+
+            <ul class="social" aria-label="Redes sociales">
+                <li><a href="#" aria-label="Instagram" title="Instagram">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.5"/><path d="M7,2h10a5,5,0,0,1,5,5V17a5,5,0,0,1-5,5H7a5,5,0,0,1-5-5V7A5,5,0,0,1,7,2Zm10,2H7A3,3,0,0,0,4,7V17a3,3,0,0,0,3,3H17a3,3,0,0,0,3-3V7A3,3,0,0,0,17,4Zm1.3,2.2a1,1,0,1,1-1.4,1.4,1,1,0,0,1,1.4-1.4Z"/></svg>
+                </a></li>
+                <li><a href="#" aria-label="Facebook" title="Facebook">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 10h3l-1 4h-2v8h-4v-8H7v-4h3V8a5 5 0 0 1 5-5h2v4h-2a1 1 0 0 0-1 1v2z"/></svg>
+                </a></li>
+                <li><a href="#" aria-label="YouTube" title="YouTube">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 12s0-3-.4-4.4a3 3 0 0 0-2.1-2.1C18.9 5 12 5 12 5s-6.9 0-8.5.5a3 3 0 0 0-2.1 2.1C1 9 1 12 1 12s0 3 .4 4.4a3 3 0 0 0 2.1 2.1C5.1 19 12 19 12 19s6.9 0 8.5-.5a3 3 0 0 0 2.1-2.1C23 15 23 12 23 12zM10 15V9l6 3-6 3z"/></svg>
+                </a></li>
+            </ul>
+            </div>
+
+            <!-- Navegación -->
+            <nav class="footer-nav" aria-label="Enlaces del sitio">
+                <h3 id="footer-title">Explorar</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="catalogo.html">Catálogo</a></li>
+                    <li><a href="ofertas.html">Ofertas</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <!-- Soporte -->
+            <div class="footer-support" aria-label="Soporte y ayuda">
+                <h3>Soporte</h3>
+                <ul>
+                    <li><a href="#">Guías de compra</a></li>
+                    <li><a href="#">Garantía y devoluciones</a></li>
+                    <li><a href="#">Envíos y seguimiento</a></li>
+                    <li><a href="#">Preguntas frecuentes</a></li>
+                </ul>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="footer-newsletter">
+                <h3>Suscríbete</h3>
+                <p>Recibe ofertas y lanzamientos exclusivos.</p>
+                <form class="newsletter-form" action="#" method="post" aria-label="Formulario de suscripción">
+                    <label class="sr-only" for="nl-email">Correo electrónico</label>
+                    <input id="nl-email" type="email" name="email" placeholder="tu@email.com" required>
+                    <button type="submit" class="btn btn--primary">Suscribirme</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom__wrap">
+            <p>© 2025 Tienda Cámaras Fotográficas. Todos los derechos reservados.</p>
+            <ul class="footer-legal" aria-label="Legales">
+                <li><a href="#">Términos</a></li>
+                <li><a href="#">Privacidad</a></li>
+                <li><a href="#">Cookies</a></li>
+            </ul>
+            </div>
+        </div>
+   </footer>
+
+</body>
+</html>

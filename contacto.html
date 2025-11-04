@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Cámaras Fotográficas</title>
+    <link rel="stylesheet" href="assets/css/normalize.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/styleContacto.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&family=Roboto:wght@600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    
+      <header>
+        <div class="box-header">
+            <a href="index.html"><img class="logo" src="assets/img/Logo Tienda Cámaras Fotográficas.png" alt="logo"></a>
+            <!-- Botón hamburguesa (solo visible en móvil/tablet) -->
+            <button class="nav-toggle-btn" aria-label="Menú">
+                <svg width="40" height="40" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </button>
+             <nav class="nav-menu" aria-label="navegación principal">
+                <ul class="menu">
+                    <li><a href="index.html">INICIO</a></li>
+                    <li><a href="catalogo.html">CATALOGO</a></li>
+                    <li><a href="ofertas.html">OFERTAS</a></li>
+                    <li><a href="contacto.html" class="active">CONTACTO</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+    <main>
+    <!-- HERO CONTACTO -->
+        <section class="contact-hero" aria-labelledby="contact-title">
+            <div class="container">
+            <h1 id="contact-title">Hablemos de tu próximo equipo</h1>
+            <p>Asesoría experta para armar tu set de fotografía: cámaras, lentes e iluminación.</p>
+            </div>
+        </section>
+
+        <!-- INFO RÁPIDA -->
+        <section class="contact-cards" aria-label="Vías de contacto">
+            <div class="container contact-cards__grid">
+
+            <article class="c-card">
+                <div class="c-card__icon" aria-hidden="true">📞</div>
+                <h2 class="c-card__title">Teléfono</h2>
+                <p class="c-card__text"><a href="tel:+56938844006">+56 9 3884 4006</a></p>
+                <span class="c-card__hint">Lun–Sáb · 09:00–19:00</span>
+            </article>
+
+            <article class="c-card">
+                <div class="c-card__icon" aria-hidden="true">💬</div>
+                <h2 class="c-card__title">WhatsApp</h2>
+                <p class="c-card__text"><a href="https://wa.me/56938844006" target="_blank" rel="noopener">Escríbenos ahora</a></p>
+                <span class="c-card__hint">Respuesta en minutos</span>
+            </article>
+
+            <article class="c-card">
+                <div class="c-card__icon" aria-hidden="true">✉️</div>
+                <h2 class="c-card__title">Correo</h2>
+                <p class="c-card__text"><a href="mailto:webservices@johnwebdesigner.site">webservices@johnwebdesigner.site</a></p>
+                <span class="c-card__hint">24/7 · Contestamos en 1 día</span>
+            </article>
+
+            </div>
+        </section>
+
+        <!-- FORMULARIO + MAPA -->
+        <section class="contact-main" aria-labelledby="form-title">
+            <div class="container contact-main__grid">
+            
+            <!-- FORM -->
+            <div class="contact-form__box">
+                <h2 id="form-title">Envíanos un mensaje</h2>
+                <p class="contact-form__lead">Cuéntanos qué buscas (tipo de cámara, presupuesto, uso) y te asesoramos gratis.</p>
+
+                <form class="contact-form" action="#" method="post" novalidate aria-describedby="form-help">
+                <div class="field">
+                    <label for="name">Nombre y apellido</label>
+                    <input id="name" name="name" type="text" placeholder="Ej: Juan Pérez" required>
+                    <small class="error-msg">Este campo es obligatorio.</small>
+                </div>
+
+                <div class="field">
+                    <label for="email">Correo electrónico</label>
+                    <input id="email" name="email" type="email" placeholder="tucorreo@ejemplo.com" required>
+                    <small class="error-msg">Ingresa un correo válido.</small>
+                </div>
+
+                <div class="field">
+                    <label for="phone">Teléfono (opcional)</label>
+                    <input id="phone" name="phone" type="tel" placeholder="+56 9 1234 5678" inputmode="tel">
+                </div>
+
+                <div class="field">
+                    <label for="topic">Interés</label>
+                    <select id="topic" name="topic" required>
+                    <option value="">Selecciona una opción</option>
+                    <option value="camaras">Cámaras</option>
+                    <option value="lentes">Lentes</option>
+                    <option value="iluminacion">Iluminación</option>
+                    <option value="accesorios">Accesorios</option>
+                    <option value="combo">Armar combo</option>
+                    <option value="otro">Otro</option>
+                    </select>
+                    <small class="error-msg">Selecciona una opción.</small>
+                </div>
+
+                <div class="field">
+                    <label for="message">Mensaje</label>
+                    <textarea id="message" name="message" rows="5" placeholder="¿Qué equipo necesitas? ¿Para qué uso?"></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn-send">Enviar mensaje</button>
+                    <p id="form-help" class="form-help">Al enviar aceptas nuestros <a href="#">Términos</a> y <a href="#">Privacidad</a>.</p>
+                </div>
+                </form>
+            </div>
+
+            <!-- INFO / MAPA -->
+            <aside class="contact-info" aria-label="Información de contacto y ubicación">
+                <div class="info-box">
+                <h3>Horarios</h3>
+                <ul class="info-list">
+                    <li><strong>Lun–Vie:</strong> 09:00–19:00</li>
+                    <li><strong>Sábado:</strong> 10:00–14:00</li>
+                    <li><strong>Domingo:</strong> Cerrado</li>
+                </ul>
+                </div>
+
+                <div class="info-box">
+                <h3>Ubicación</h3>
+                <p>Santiago de Chile · Atención online y retiro coordinado.</p>
+                <div class="map" role="img" aria-label="Mapa de referencia">
+                    <!-- Contenedor visual (puedes reemplazar por un iframe de Google Maps) -->
+                </div>
+                <a class="link-map" href="https://maps.google.com" target="_blank" rel="noopener">Ver en Google Maps</a>
+                </div>
+
+                <div class="info-box">
+                <h3>Medios de pago</h3>
+                <ul class="info-list">
+                    <li>Tarjetas de crédito/débito</li>
+                    <li>Transferencia bancaria</li>
+                    <li>Mercado Pago</li>
+                </ul>
+                </div>
+            </aside>
+
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="site-footer" aria-labelledby="footer-title">
+        <div class="container footer-top">
+            <!-- Marca / descripción -->
+            <div class="footer-brand">
+            <a href="index.html" class="footer-logo" aria-label="Inicio">
+               <img id="logo-bn" src="assets/img/Logo BN.png" alt="Tienda Cámaras Fotográficas" />
+            </a>
+            <p class="footer-desc">
+                Equipos profesionales de fotografía, lentes y accesorios con garantía oficial y asesoría experta.
+            </p>
+
+            <ul class="social" aria-label="Redes sociales">
+                <li><a href="#" aria-label="Instagram" title="Instagram">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.5"/><path d="M7,2h10a5,5,0,0,1,5,5V17a5,5,0,0,1-5,5H7a5,5,0,0,1-5-5V7A5,5,0,0,1,7,2Zm10,2H7A3,3,0,0,0,4,7V17a3,3,0,0,0,3,3H17a3,3,0,0,0,3-3V7A3,3,0,0,0,17,4Zm1.3,2.2a1,1,0,1,1-1.4,1.4,1,1,0,0,1,1.4-1.4Z"/></svg>
+                </a></li>
+                <li><a href="#" aria-label="Facebook" title="Facebook">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 10h3l-1 4h-2v8h-4v-8H7v-4h3V8a5 5 0 0 1 5-5h2v4h-2a1 1 0 0 0-1 1v2z"/></svg>
+                </a></li>
+                <li><a href="#" aria-label="YouTube" title="YouTube">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 12s0-3-.4-4.4a3 3 0 0 0-2.1-2.1C18.9 5 12 5 12 5s-6.9 0-8.5.5a3 3 0 0 0-2.1 2.1C1 9 1 12 1 12s0 3 .4 4.4a3 3 0 0 0 2.1 2.1C5.1 19 12 19 12 19s6.9 0 8.5-.5a3 3 0 0 0 2.1-2.1C23 15 23 12 23 12zM10 15V9l6 3-6 3z"/></svg>
+                </a></li>
+            </ul>
+            </div>
+
+            <!-- Navegación -->
+            <nav class="footer-nav" aria-label="Enlaces del sitio">
+            <h3 id="footer-title">Explorar</h3>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="ofertas.html">Ofertas</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+            </nav>
+
+            <!-- Soporte -->
+            <div class="footer-support" aria-label="Soporte y ayuda">
+            <h3>Soporte</h3>
+            <ul>
+                <li><a href="#">Guías de compra</a></li>
+                <li><a href="#">Garantía y devoluciones</a></li>
+                <li><a href="#">Envíos y seguimiento</a></li>
+                <li><a href="#">Preguntas frecuentes</a></li>
+            </ul>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="footer-newsletter">
+            <h3>Suscríbete</h3>
+            <p>Recibe ofertas y lanzamientos exclusivos.</p>
+            <form class="newsletter-form" action="#" method="post" aria-label="Formulario de suscripción">
+                <label class="sr-only" for="nl-email">Correo electrónico</label>
+                <input id="nl-email" type="email" name="email" placeholder="tu@email.com" required>
+                <button type="submit" class="btn btn--primary">Suscribirme</button>
+            </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom__wrap">
+            <p>© 2025 Tienda Cámaras Fotográficas. Todos los derechos reservados.</p>
+            <ul class="footer-legal" aria-label="Legales">
+                <li><a href="#">Términos</a></li>
+                <li><a href="#">Privacidad</a></li>
+                <li><a href="#">Cookies</a></li>
+            </ul>
+            </div>
+        </div>
+   </footer>
+
+</body>
+</html>

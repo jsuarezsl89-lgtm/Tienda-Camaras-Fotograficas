@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Cámaras Fotográficas</title>
+    <link rel="stylesheet" href="assets/css/normalize.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/styleOfertas.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&family=Roboto:wght@600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+
+        <div class="box-header">
+            <a href="index.html"><img class="logo" src="assets/img/Logo Tienda Cámaras Fotográficas.png" alt="logo"></a>
+            <!-- Botón hamburguesa (solo visible en móvil/tablet) -->
+            <button class="nav-toggle-btn" aria-label="Menú">
+                <svg width="40" height="40" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </button>
+             <nav class="nav-menu" aria-label="navegación principal">
+                <ul class="menu">
+                    <li><a href="index.html">INICIO</a></li>
+                    <li><a href="catalogo.html">CATALOGO</a></li>
+                    <li><a href="ofertas.html" class="active">OFERTAS</a></li>
+                    <li><a href="contacto.html">CONTACTO</a></li>
+                </ul>
+            </nav>
+        </div>
+      
+    </header>
+
+
+    <main>
+
+        <!-- HERO OFERTAS -->
+        <section class="offers-hero" aria-labelledby="offers-title">
+            <div class="container">
+            <h1 id="offers-title">Ofertas por tiempo limitado</h1>
+            <p>Aprovecha descuentos exclusivos en cámaras, lentes y accesorios.</p>
+            </div>
+        </section>
+
+        <!-- FILTROS / ORDEN -->
+        <section class="offers-controls" aria-label="Controles de ofertas">
+            <div class="container controls-wrap">
+                <form class="filters" aria-label="Filtros">
+                    <label>
+                    <span class="sr-only">Categoría</span>
+                    <select name="categoria" aria-label="Categoría">
+                        <option value="">Todas las categorías</option>
+                        <option value="camaras">Cámaras</option>
+                        <option value="lentes">Lentes</option>
+                        <option value="accesorios">Accesorios</option>
+                        <option value="iluminacion">Iluminación</option>
+                    </select>
+                    </label>
+
+                    <label>
+                    <span class="sr-only">Rango de precio</span>
+                    <select name="precio" aria-label="Rango de precio">
+                        <option value="">Todos los precios</option>
+                        <option value="0-199">$0 – $199</option>
+                        <option value="200-499">$200 – $499</option>
+                        <option value="500-999">$500 – $999</option>
+                        <option value="1000+">$1000+</option>
+                    </select>
+                    </label>
+                </form>
+
+                <form class="sort" aria-label="Ordenar">
+                    <label>
+                    <span class="sr-only">Ordenar por</span>
+                    <select name="orden" aria-label="Ordenar por">
+                        <option value="relevancia">Ordenar: Relevancia</option>
+                        <option value="mayor-descuento">Mayor descuento</option>
+                        <option value="menor-precio">Menor precio</option>
+                        <option value="mayor-precio">Mayor precio</option>
+                        <option value="novedades">Novedades</option>
+                    </select>
+                    </label>
+                </form>
+            </div>
+        </section>
+
+        <!-- GRID DE OFERTAS -->
+        <section class="offers-grid" aria-labelledby="grid-title">
+            <div class="container">
+            <h2 id="grid-title" class="sr-only">Listado de productos en oferta</h2>
+
+            <div class="grid">
+                <!-- CARD 1 -->
+                <article class="offer-card">
+                <a href="catalogo.html#prod-101" class="card-link" aria-label="Ver detalle Cámara Mirrorless Alpha X">
+                    <span class="badge">-25%</span>
+                    <div class="media" role="img" aria-label="Cámara Mirrorless Alpha X"></div>
+                    <div class="info">
+                    <h3 class="title">Mirrorless Alpha X</h3>
+                    <p class="subtitle">Sensor Full-Frame 24MP · 4K</p>
+                    <div class="price-row">
+                        <span class="price-now">$ 1.199</span>
+                        <span class="price-old">$ 1.599</span>
+                    </div>
+                    <button class="btn-add" type="button" aria-label="Agregar Mirrorless Alpha X al carrito">Agregar</button>
+                    </div>
+                </a>
+                </article>
+
+                <!-- CARD 2 -->
+                <article class="offer-card">
+                <a href="catalogo.html#prod-102" class="card-link" aria-label="Ver detalle Lente 50mm f/1.8 Prime">
+                    <span class="badge">-35%</span>
+                    <div class="media" role="img" aria-label="Lente 50mm f/1.8 Prime"></div>
+                    <div class="info">
+                    <h3 class="title">Lente 50mm f/1.8 Prime</h3>
+                    <p class="subtitle">Bokeh suave · Enfoque rápido</p>
+                    <div class="price-row">
+                        <span class="price-now">$ 169</span>
+                        <span class="price-old">$ 259</span>
+                    </div>
+                    <button class="btn-add" type="button" aria-label="Agregar Lente 50mm al carrito">Agregar</button>
+                    </div>
+                </a>
+                </article>
+
+                <!-- CARD 3 -->
+                <article class="offer-card">
+                <a href="catalogo.html#prod-103" class="card-link" aria-label="Ver detalle Trípode Carbon Pro">
+                    <span class="badge">-18%</span>
+                    <div class="media" role="img" aria-label="Trípode Carbon Pro"></div>
+                    <div class="info">
+                    <h3 class="title">Trípode Carbon Pro</h3>
+                    <p class="subtitle">Fibra de carbono · Cabezal fluido</p>
+                    <div class="price-row">
+                        <span class="price-now">$ 189</span>
+                        <span class="price-old">$ 229</span>
+                    </div>
+                    <button class="btn-add" type="button" aria-label="Agregar Trípode Carbon Pro al carrito">Agregar</button>
+                    </div>
+                </a>
+                </article>
+
+                <!-- CARD 4 -->
+                <article class="offer-card">
+                <a href="catalogo.html#prod-104" class="card-link" aria-label="Ver detalle Kit LED Studio 2x Panel">
+                    <span class="badge">-30%</span>
+                    <div class="media" role="img" aria-label="Kit LED Studio 2x Panel"></div>
+                    <div class="info">
+                    <h3 class="title">Kit LED Studio (2 Paneles)</h3>
+                    <p class="subtitle">Bicolor · CRI 96+ · App</p>
+                    <div class="price-row">
+                        <span class="price-now">$ 229</span>
+                        <span class="price-old">$ 329</span>
+                    </div>
+                    <button class="btn-add" type="button" aria-label="Agregar Kit LED Studio al carrito">Agregar</button>
+                    </div>
+                </a>
+                </article>
+            </div>
+            </div>
+        </section>
+
+        <!-- CTA FINAL -->
+        <section class="offers-cta" aria-labelledby="offers-cta-title">
+            <div class="container cta-box">
+            <h2 id="offers-cta-title">¿Buscas un pack con más descuento?</h2>
+            <p>Arma tu combo (cámara + lente + trípode) y te asesoramos gratis.</p>
+            <a class="btn-cta" href="contacto.html">Pedir asesoría</a>
+            </div>
+        </section>
+
+    </main>
+
+
+   <footer class="site-footer" aria-labelledby="footer-title">
+        <div class="container footer-top">
+            <!-- Marca / descripción -->
+            <div class="footer-brand">
+            <a href="index.html" class="footer-logo" aria-label="Inicio">
+                <img id="logo-bn" src="assets/img/Logo BN.png" alt="Tienda Cámaras Fotográficas" />
+            </a>
+            <p class="footer-desc">
+                Equipos profesionales de fotografía, lentes y accesorios con garantía oficial y asesoría experta.
+            </p>
+
+            <ul class="social" aria-label="Redes sociales">
+                <li><a href="#" aria-label="Instagram" title="Instagram">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.5"/><path d="M7,2h10a5,5,0,0,1,5,5V17a5,5,0,0,1-5,5H7a5,5,0,0,1-5-5V7A5,5,0,0,1,7,2Zm10,2H7A3,3,0,0,0,4,7V17a3,3,0,0,0,3,3H17a3,3,0,0,0,3-3V7A3,3,0,0,0,17,4Zm1.3,2.2a1,1,0,1,1-1.4,1.4,1,1,0,0,1,1.4-1.4Z"/></svg>
+                </a></li>
+                <li><a href="#" aria-label="Facebook" title="Facebook">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 10h3l-1 4h-2v8h-4v-8H7v-4h3V8a5 5 0 0 1 5-5h2v4h-2a1 1 0 0 0-1 1v2z"/></svg>
+                </a></li>
+                <li><a href="#" aria-label="YouTube" title="YouTube">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 12s0-3-.4-4.4a3 3 0 0 0-2.1-2.1C18.9 5 12 5 12 5s-6.9 0-8.5.5a3 3 0 0 0-2.1 2.1C1 9 1 12 1 12s0 3 .4 4.4a3 3 0 0 0 2.1 2.1C5.1 19 12 19 12 19s6.9 0 8.5-.5a3 3 0 0 0 2.1-2.1C23 15 23 12 23 12zM10 15V9l6 3-6 3z"/></svg>
+                </a></li>
+            </ul>
+            </div>
+
+            <!-- Navegación -->
+            <nav class="footer-nav" aria-label="Enlaces del sitio">
+            <h3 id="footer-title">Explorar</h3>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="ofertas.html">Ofertas</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+            </nav>
+
+            <!-- Soporte -->
+            <div class="footer-support" aria-label="Soporte y ayuda">
+            <h3>Soporte</h3>
+            <ul>
+                <li><a href="#">Guías de compra</a></li>
+                <li><a href="#">Garantía y devoluciones</a></li>
+                <li><a href="#">Envíos y seguimiento</a></li>
+                <li><a href="#">Preguntas frecuentes</a></li>
+            </ul>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="footer-newsletter">
+            <h3>Suscríbete</h3>
+            <p>Recibe ofertas y lanzamientos exclusivos.</p>
+            <form class="newsletter-form" action="#" method="post" aria-label="Formulario de suscripción">
+                <label class="sr-only" for="nl-email">Correo electrónico</label>
+                <input id="nl-email" type="email" name="email" placeholder="tu@email.com" required>
+                <button type="submit" class="btn btn--primary">Suscribirme</button>
+            </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom__wrap">
+            <p>© 2025 Tienda Cámaras Fotográficas. Todos los derechos reservados.</p>
+            <ul class="footer-legal" aria-label="Legales">
+                <li><a href="#">Términos</a></li>
+                <li><a href="#">Privacidad</a></li>
+                <li><a href="#">Cookies</a></li>
+            </ul>
+            </div>
+        </div>
+   </footer>
+
+
+</body>
+</html>
